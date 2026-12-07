@@ -148,10 +148,11 @@ dialog .row>div{flex:1}
 <div><label for="token">Token (fine-grained)</label><input id="token" type="password" required autocomplete="off"></div>
 </div>
 <label for="zip">Exportação do LinkedIn (.zip ou arquivos .csv)</label>
-<input id="zip" type="file" accept=".zip,.csv" multiple required>
+<input id="zip" type="file" accept=".zip,.csv" multiple>
 <div id="log"></div>
 <div class="btns">
 <button class="btn primary" type="button" id="runBtn">Importar e publicar</button>
+<button class="btn ghost" type="button" id="saveBtn">Salvar configuração</button>
 <button class="btn ghost" type="button" id="closeBtn">Fechar</button>
 <button class="btn ghost" type="button" id="logoutBtn">Sair deste navegador</button>
 </div>
@@ -211,6 +212,16 @@ $('adminBtn').onclick = () => {
 };
 $('closeBtn').onclick = () => $('dlg').close();
 $('logoutBtn').onclick = () => { try { localStorage.removeItem(KEY); } catch {} $('token').value = ''; $('log').textContent = 'Credenciais apagadas deste navegador.'; };
+$('saveBtn').onclick = async () => {
+  $('log').textContent = '';
+  const owner = $('owner').value.trim(), repo = $('repo').value.trim(), branch = $('branch').value.trim() || 'main', token = $('token').value.trim();
+  if (!owner || !repo || !token) { log('Preencha usuário, repositório e token.'); return; }
+  try { localStorage.setItem(KEY, JSON.stringify({ owner, repo, branch, token })); } catch {}
+  log('Testando acesso ao repositório…');
+  const r = await fetch(`https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}`, { headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json' } });
+  const j = r.ok ? await r.json() : null;
+  log(j && j.permissions && j.permissions.push ? 'Tudo certo! Token salvo neste navegador e com permissão de escrita.' : `Token salvo, mas o GitHub respondeu ${r.status}. Confira o repositório e a permissão Contents: Read and write.`);
+};
 const log = (m) => { $('log').textContent += m + '\n'; };
 
 function parseCSV(text) {
@@ -304,8 +315,9 @@ const b64 = (str) => { const bytes = new TextEncoder().encode(str); let bin = ''
 $('runBtn').onclick = async () => {
   $('log').textContent = '';
   const owner = $('owner').value.trim(), repo = $('repo').value.trim(), branch = $('branch').value.trim() || 'main', token = $('token').value.trim();
-  if (!owner || !repo || !token || !$('zip').files.length) { log('Preencha todos os campos e escolha o arquivo do LinkedIn.'); return; }
+  if (!owner || !repo || !token) { log('Preencha usuário, repositório e token.'); return; }
   try { localStorage.setItem(KEY, JSON.stringify({ owner, repo, branch, token })); } catch {}
+  if (!$('zip').files.length) { log('Configuração salva. Para atualizar, escolha o .zip do LinkedIn e clique em Importar e publicar.'); return; }
   $('runBtn').disabled = true;
   try {
     log('Lendo a exportação do LinkedIn…');
