@@ -206,7 +206,7 @@ const saved = () => { try { return JSON.parse(localStorage.getItem(KEY) || 'null
 if (location.hash === '#admin' || saved()) $('adminBtn').hidden = false;
 $('adminBtn').onclick = () => {
   const s = saved() || {};
-  $('owner').value = s.owner || ''; $('repo').value = s.repo || ''; $('branch').value = s.branch || 'main'; $('token').value = s.token || '';
+  $('owner').value = s.owner || 'NathanDeodato'; $('repo').value = s.repo || 'nathandeodato.github.io'; $('branch').value = s.branch || 'main'; $('token').value = s.token || '';
   $('log').textContent = ''; $('dlg').showModal();
 };
 $('closeBtn').onclick = () => $('dlg').close();
