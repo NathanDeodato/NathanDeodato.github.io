@@ -1,0 +1,38 @@
+{
+  "name": "Nathan Deodato",
+  "pronouns": "Ele/dele",
+  "headline": "Estudante de Engenharia Eletrônica | Designer de PCB e Componentes | Esquemas Elétricos | Designer 3D | Desenvolvedor de Software Embarcado",
+  "location": "Rio de Janeiro, Brasil",
+  "linkedin": "https://www.linkedin.com/in/nathandeodato",
+  "email": "",
+  "availability": "Aberto a vagas de Trainee, Especialista técnico e Técnico · presencial, híbrido ou remoto",
+  "summary": "Sou natural e residente do Rio de Janeiro e curso Engenharia Eletrônica no CEFET/RJ (UFCIRJ). Sou uma pessoa proativa, dinâmica e sempre em busca de novos desafios que contribuam para meu desenvolvimento técnico e profissional.\n\nNo Ramo Estudantil IEEE CEFET/RJ, já atuei como Chair e hoje sou Vice Chair da Aerospace and Electronic Systems Society (AESS), com papel estratégico e técnico no desenvolvimento de projetos e na gestão do capítulo, com foco em PCBs, sistemas embarcados e coleta e tratamento de dados.\n\nProfissionalmente, atuei em projetos fotovoltaicos e hoje sou estagiário em engenharia de manutenção. Trabalho com AutoCAD 2D aplicado à elétrica, Autodesk Inventor para modelagem 3D, Fusion 360 para PCBs e componentes eletrônicos, Excel e Power BI para análise de dados e Python para soluções e automações.",
+  "positions": [
+    {"title": "Estagiário de Engenharia de Manutenção", "company": "Ternium", "location": "Rio de Janeiro, Brasil · Híbrido", "start": "jan. 2026", "end": "", "description": "Gestão de projetos: monitoramento e suporte técnico no desenvolvimento de novos projetos de engenharia e manutenção.\nEngenharia de manutenção: revisão e otimização de planos de manutenção preventiva e preditiva para garantir a disponibilidade dos ativos.\nGestão de materiais: especificação técnica e cadastramento de itens sobressalentes.\nSuporte à inspeção: apoio na análise de falhas e diagnósticos em campo.\nIntervenções técnicas: acompanhamento presencial de intervenções em equipamentos, garantindo conformidade técnica e de segurança."},
+    {"title": "Vice-Presidente · AESS IEEE CEFET-RJ", "company": "Ramo Estudantil IEEE CEFET-RJ", "location": "Rio de Janeiro, Brasil", "start": "fev. 2026", "end": "", "description": "Desenvolvimento de placas de circuito impresso (PCB), programação de sistemas embarcados, ferramentas de análise e modelagem 3D de componentes, garantindo a integração entre hardware e estrutura mecânica. Gerenciamento de cronogramas e recursos, distribuição de demandas e acompanhamento da execução."},
+    {"title": "Membro de Eletrônica · AESS", "company": "Ramo Estudantil IEEE CEFET-RJ", "location": "Rio de Janeiro, Brasil", "start": "jun. 2024", "end": "", "description": "Projeto de eletrônica embarcada: da concepção de circuitos e layout de PCB à integração de microcontroladores que processam dados de sensores, incluindo sensores barométricos."},
+    {"title": "Presidente · AESS IEEE CEFET-RJ", "company": "Ramo Estudantil IEEE CEFET-RJ", "location": "Rio de Janeiro, Brasil", "start": "nov. 2024", "end": "jan. 2026", "description": "Liderança do capítulo: visitas técnicas, projetos multidisciplinares e gestão estratégica de recursos, processos e pessoas."},
+    {"title": "Estagiário de Engenharia — Projetos", "company": "SolarOn", "location": "Rio de Janeiro, Brasil · Presencial", "start": "abr. 2025", "end": "jan. 2026", "description": "Design e dimensionamento de sistemas fotovoltaicos; simulação de perdas e análise de desempenho energético; análise de faturas para viabilidade técnico-econômica; etapas iniciais de homologação junto à concessionária; elaboração de projeto inicial, executivo e As Built; definição de estrutura e orientação dos módulos."},
+    {"title": "Student Member", "company": "IEEE", "location": "Híbrido", "start": "jan. 2025", "end": "", "description": "Participação em atividades técnicas, eventos e capítulos estudantis do IEEE, com projetos colaborativos e networking internacional."},
+    {"title": "Assessor da Presidência · AESS", "company": "Ramo Estudantil IEEE CEFET-RJ", "location": "Rio de Janeiro, Brasil", "start": "ago. 2024", "end": "nov. 2024", "description": "Apoio à coordenação do capítulo, comunicação entre diretoria e membros, organização de eventos e workshops, relatórios e mentoria de novos membros."}
+  ],
+  "education": [
+    {"school": "UFCIRJ — Universidade Federal de Ciência e Inovação do Rio de Janeiro (CEFET/RJ)", "degree": "Bacharelado, Engenharia Eletrônica", "start": "mar. 2024", "end": "dez. 2029", "notes": "Membro do IEEE no CEFET/RJ."},
+    {"school": "J.R Lages", "degree": "Ensino Médio", "start": "2021", "end": "2023", "notes": ""}
+  ],
+  "certifications": [
+    {"name": "Lógica de Programação Avançada", "authority": "LinkedIn", "date": "nov. 2026", "url": ""},
+    {"name": "Introdução às Funções Lógicas no Excel", "authority": "LinkedIn", "date": "nov. 2026", "url": ""},
+    {"name": "Electrical Systems: Panel Boards, Frequency Drives, and Transformers", "authority": "LinkedIn", "date": "set. 2026", "url": ""},
+    {"name": "Introduction to PLC and Industrial Automation", "authority": "LinkedIn", "date": "set. 2026", "url": ""},
+    {"name": "Indústria 4.0: Gestão de Projetos", "authority": "LinkedIn", "date": "set. 2026", "url": ""},
+    {"name": "Dicas Rápidas do Excel", "authority": "LinkedIn", "date": "set. 2026", "url": ""},
+    {"name": "Primeiros Passos com o Microsoft 365 Copilot", "authority": "LinkedIn", "date": "set. 2026", "url": ""},
+    {"name": "Descubra o Power BI", "authority": "LinkedIn", "date": "jun. 2026", "url": ""},
+    {"name": "Formação Básica em Word", "authority": "LinkedIn", "date": "jun. 2026", "url": ""},
+    {"name": "Git e GitHub: Formação Básica", "authority": "LinkedIn", "date": "mai. 2026", "url": ""},
+    {"name": "Introdução ao CAD — AutoCAD 2D e Fusion 360", "authority": "CEFET/RJ", "date": "", "url": ""}
+  ],
+  "skills": ["Design de PCB", "Esquemas elétricos", "Sistemas embarcados", "Microcontroladores e sensores", "CLP e automação industrial", "Equipamentos elétricos", "Energia solar fotovoltaica", "Manutenção preventiva e preditiva", "AutoCAD 2D", "Autodesk Inventor", "Fusion 360", "Solergo", "Python", "Git e GitHub", "Excel", "Power BI", "Power Apps", "Gestão de projetos", "Liderança de equipes", "Indústria 4.0"],
+  "updatedAt": "2026-12-06"
+}
